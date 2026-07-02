@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-query"
+version = "0.1.0"
+description = "RAG query rewriting + BM25 keyword extraction (DeepSeek-powered)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+# Runtime dependencies live in requirements.txt (per project choice).
+# This file only carries build/packaging metadata for `pip install -e .`.
+
+[tool.setuptools.packages.find]
+include = ["rag_query*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: tests that call the real DeepSeek API (skipped without DEEPSEEK_API_KEY)",
+]

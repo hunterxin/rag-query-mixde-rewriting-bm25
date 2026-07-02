@@ -1,0 +1,5 @@
+# Runtime dependencies
+openai>=1.0
+jieba
+python-dotenv
+rank-bm25
